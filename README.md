@@ -1,56 +1,89 @@
+<div align="center">
+
 # Mykhailo Kishko
-**Go Backend Engineer | High-Concurrency & Distributed Systems**  
-📍 Lviv, Ukraine | 📞 +380 68 781 9423 | ✉️ kishkomyhajlo@gmail.com  
-🔗 [github.com/mykhailokishko](https://github.com/mykhailokishko) | 🔗 [gitlab.com/mykhailokishko](https://gitlab.com/mykhailokishko)
+
+**Backend & AI Software Engineer · Go, Python (FastAPI) & Distributed Systems**
+
+Lviv, Ukraine · Software Engineering @ Lviv Polytechnic National University
+
+[![Telegram](https://img.shields.io/badge/Telegram-@m__kishko-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/m_kishko)
+[![Email](https://img.shields.io/badge/Email-kishkomyhajlo@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kishkomyhajlo@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-mykhailokishko-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mykhailokishko)
+[![GitLab](https://img.shields.io/badge/GitLab-mykhailokishko-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/mykhailokishko)
+
+</div>
 
 ---
 
-## 🚀 Professional Summary
-Software Engineering student ranked #1 academically at Lviv Polytechnic National University. Backend Engineer focused on fault-tolerant financial ledgers, low-latency Go microservices, and high-concurrency event-driven systems. Deep practical expertise in Clean/Hexagonal Architecture, transactional outbox streaming with PostgreSQL and Apache Kafka, zero-allocation hot paths, and deadlock-free SQL concurrency patterns.
+### About Me
+
+3rd-year Software Engineering student at **Lviv Polytechnic National University** (ranked **#1 in study group** and **Top-5 out of 145 students** on the course, academic merit scholarship holder).
+
+I build reliable backend services and AI-assisted developer tools from first principles — combining clean domain architecture and strict contracts with zero-allocation algorithms, relational/vector databases, and automated verification.
 
 ---
 
-## 🎓 Education
+### Featured Repositories
 
-**Lviv Polytechnic National University**  
-*Bachelor of Software Engineering (Specialty 121)* — **Ranked #1 Student in Department** | *Sep. 2024 – Present*
-- **Top-1 Academic Excellence:** Ranked 1st overall in academic standing across the entire Software Engineering specialty.
-- **Relevant Coursework:** Operating Systems & Systems Programming, Relational Database Internals, High-Performance Computing, Computer Architecture, Distributed Systems.
+#### 🤖 [SpecForge AI — Spec-Driven Code & Task Audit Agent](https://github.com/mykhailokishko/specforge-ai)
+`Python 3.12+` · `FastAPI` · `React` · `TypeScript` · `PostgreSQL (pgvector)` · `SSE` · `Docker Compose`
+- **Agentic Spec-Driven Workflow:** Decomposes technical specifications into structured engineering tasks and audits code diffs against acceptance criteria using LLM Tool Calling and strict Pydantic v2 structured outputs.
+- **Real-Time Streaming & Semantic Retrieval:** Streams agent reasoning steps and tool calls via Server-Sent Events (SSE) to a React + TypeScript workspace, backed by PostgreSQL `pgvector` (HNSW index) retrieval and multi-container Docker Compose orchestration.
 
----
-
-## 🛠️ Technical Competencies
-
-- **Languages & Core Runtime:** Go 1.26+ (Goroutines, Channels, `sync.Pool`, Escape Analysis, Race Detector), SQL (PostgreSQL 16 dialect), C/C++ basics, Bash scripting.
-- **Databases & Caching:** PostgreSQL 16 (`pgx/v5`, MVCC, Row-Level Locks, `FOR UPDATE SKIP LOCKED`, Connection Pools, Partial Indexes), Redis 7 (Distributed Locks + Watchdog, Atomic Lua Scripts, ZSET Rate Limiting, Cache-Aside).
-- **Distributed Systems & Messaging:** Apache Kafka (KRaft mode, Partition routing by `aggregate_id`, Strict FIFO Ordering, `acks=all`, Idempotent Producer, Manual Offset Commit), Transactional Outbox Pattern.
-- **Architecture & Design Patterns:** Clean / Hexagonal Architecture, Pure Explicit DI (Composition Root), Finite State Machine (FSM), Unit of Work, Circuit Breaker, Exponential Backoff + Full Jitter, REST API, gRPC / Protobuf.
-- **Testing & DevOps:** `testcontainers-go` (ephemeral PostgreSQL), Benchmark Profiling (`-benchmem`, 0 allocs/op), Race Detector (`-race`), Docker (Multi-stage `scratch` <20MB, unprivileged UID), GitLab CI/CD, Linux (`epoll`, `syscalls`, `cgroups v2`).
+#### 💳 [Card Validator API — Fintech Payment Gateway Microservice](https://github.com/mykhailokishko/api-service)
+`Go 1.22+` · `REST API` · `Clean Architecture` · `Docker`
+- **Zero-Allocation Luhn (Mod 10):** Implemented a right-to-left $O(N)$ byte traversal running in **`~40 ns/op`** with **`0 B/op`** and **`0 allocs/op`**, eliminating Garbage Collector pressure on hot paths.
+- **Flexible DTOs & Deterministic Testing:** Built a custom `UnmarshalJSON` parser supporting mixed `string` / `number` payloads without precision loss for 16–19 digit PANs, an abstracted `Clock` interface for deterministic expiration validation (`>90%` test coverage with `-race`), and a non-root (`UID 10001`) multi-stage Docker build with graceful shutdown.
 
 ---
 
-## 🏆 Key Engineering Projects
+### Engineering & Leadership Highlights
 
-### 🖨️ PrintFlow — Industrial ERP/MES Backend Platform
-*Go 1.26 | PostgreSQL 16 | Apache Kafka (KRaft) | pgx/v5 | Singleflight | Docker Compose* | *October 2026 – Present*
-- **Clean Domain Engine & FSM:** Architected an isolated domain model enforcing order state machine transitions (`DRAFT` → `SHIPPED`) and zero IEEE 754 precision loss using fixed-point integer units (`int64` grams) and Basis Points (`AllowedWasteBps`).
-- **Zero-Allocation Data Access Layer (DAL):** Implemented a `pgx/v5` connection pool layer with a generic `Querier` interface abstracting `*pgxpool.Pool` and `*pgx.Tx`, eliminating allocation overheads during query execution and state scanning.
-- **Transactional Outbox & Unit of Work:** Engineered an atomic `CreateOrder` use-case within `OrderService` executing `INSERT INTO orders` and `INSERT INTO outbox_events` inside a single PostgreSQL ACID transaction, eliminating dual-write anomalies.
-- **Asynchronous Kafka Worker:** Developed a high-throughput event worker polling pending outbox events using `FOR UPDATE SKIP LOCKED`, featuring exponential backoff (up to 30s) and a 5-retry threshold to prevent retry storms.
-- **Singleflight Coalescer & Index Optimization:** Built a thread-safe `Singleflight` batching dispatcher to eliminate thundering herd connection starvation. Designed partial composite B-Tree indexes (`WHERE status = 'PENDING'`), reducing active index bloat by >95%.
-- **Testing Pyramid & Concurrency Guard:** Established a 4-tier testing strategy achieving 75.6%+ code coverage, including 50-goroutine concurrent stress tests validated under `go test -race` with zero race conditions.
+- **Backend & Systems Foundations:** Clean / Hexagonal Architecture, explicit dependency injection, PostgreSQL internals (MVCC, row-level locking, partial indexes), Redis caching/rate limiting, and reproducible Docker environments.
+- **Team & Tech Leadership:** Led architecture and delivery as Team/Tech Lead at **BEST::HACKath0n-2026** (solving duplicate route creation via idempotency keys) and coordinated a 7-person product team across requirements, UML modeling, Jira/Confluence, and QA traceability (`73% → 92%` coverage).
 
 ---
 
-### 🛡️ Distributed Rate Limiter & Concurrency Coordinator
-*Go | Redis 7 | Lua Scripts | epoll* | *March 2026*
-- **Sliding Window Rate Limiter:** Engineered a sliding window rate limiter in Go using Redis Sorted Sets (`ZSET`) and atomic Lua scripts, eliminating the 2x burst vulnerability of Fixed Window algorithms at window boundaries.
-- **Distributed Lock with Watchdog:** Implemented an atomic Distributed Lock pattern with UUID ownership verification and an asynchronous background Watchdog goroutine to periodically extend lock TTL during long-running background tasks.
+### Tech Stack
+
+**Languages & Backend**  
+![Go](https://img.shields.io/badge/Go_1.22+-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python_(FastAPI)-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![C/C++](https://img.shields.io/badge/C%2FC++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Databases, Messaging & APIs**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16_(pgvector)-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis_7-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC_%2F_Protobuf-244C5A?style=flat-square&logo=google&logoColor=white)
+![REST & SSE](https://img.shields.io/badge/REST_%2F_SSE-02569B?style=flat-square&logo=fastapi&logoColor=white)
+
+**DevOps, Testing & Workflow**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_(Fedora)-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira_%2F_Confluence-0052CC?style=flat-square&logo=jira&logoColor=white)
 
 ---
 
-### 💳 Card Validator API (Fintech Gateway)
-*Go 1.22+ | REST API | Clean Architecture | Docker* | *October 2026*
-- **Zero-Allocation Luhn Traversal:** Built a high-performance credit card verification microservice featuring pure $O(N)$ right-to-left byte traversal achieving 0 B/op and 0 allocs/op (~40ns/op).
-- **Flexible DTO Parsing:** Custom JSON unmarshaling seamlessly accepting heterogeneous payload types (string / number) without precision degradation.
-- **Table-Driven Verification:** >90% test coverage with deterministic Mock Clock testing and multi-stage containerization.
+### GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mykhailokishko&show_icons=true&hide_border=true&bg_color=00000000&title_color=2F81F7&icon_color=2F81F7&text_color=8B949E" alt="Mykhailo's GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mykhailokishko&layout=compact&hide_border=true&bg_color=00000000&title_color=2F81F7&text_color=8B949E" alt="Top Languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+Open to **Backend Engineering (Go / Python)** & **AI Engineering** roles.  
+Reach out via **[Telegram](https://t.me/m_kishko)** or **[kishkomyhajlo@gmail.com](mailto:kishkomyhajlo@gmail.com)**.
+
+</div>
