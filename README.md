@@ -26,7 +26,7 @@ I build reliable backend services and AI-assisted developer tools from first pri
 ### Featured Repositories
 
 #### 🤖 [SpecForge AI — Spec-Driven Code & Task Audit Agent](https://github.com/mykhailokishko/specforge-ai)
-`Python 3.15` · `FastAPI` · `React` · `TypeScript` · `PostgreSQL (pgvector)` · `SSE` · `Docker Compose`
+`Python 3.15` · `FastAPI` · `React 19` · `TypeScript 5` · `PostgreSQL 16 (pgvector)` · `SSE` · `Docker Compose`
 - **Agentic Spec-Driven Workflow:** Decomposes technical specifications into structured engineering tasks and audits code diffs against acceptance criteria using LLM Tool Calling and strict Pydantic v2 structured outputs.
 - **Real-Time Streaming & Semantic Retrieval:** Streams agent reasoning steps and tool calls via Server-Sent Events (SSE) to a React + TypeScript workspace, backed by PostgreSQL `pgvector` (HNSW index) retrieval and multi-container Docker Compose orchestration.
 
@@ -47,18 +47,18 @@ I build reliable backend services and AI-assisted developer tools from first pri
 ### Tech Stack
 
 **Languages & Backend**  
-![Go](https://img.shields.io/badge/Go_1.22+-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python_(FastAPI)-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Go](https://img.shields.io/badge/Go_1.26-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python_3.15_(FastAPI)-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript_5-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![C/C++](https://img.shields.io/badge/C%2FC++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 **Databases, Messaging & APIs**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16_(pgvector)-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis_7-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC_%2F_Protobuf-244C5A?style=flat-square&logo=google&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka_(KRaft)-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC_%2F_Protobuf_(proto3)-244C5A?style=flat-square&logo=google&logoColor=white)
 ![REST & SSE](https://img.shields.io/badge/REST_%2F_SSE-02569B?style=flat-square&logo=fastapi&logoColor=white)
 
 **DevOps, Testing & Workflow**  
