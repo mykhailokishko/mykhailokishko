@@ -26,7 +26,7 @@ I build reliable backend services and AI-assisted developer tools from first pri
 ### Featured Repositories
 
 #### 🤖 [SpecForge AI — Spec-Driven Code & Task Audit Agent](https://github.com/mykhailokishko/specforge-ai)
-`Python 3.15` · `FastAPI` · `React 19` · `TypeScript 5` · `PostgreSQL 16 (pgvector)` · `SSE` · `Docker Compose`
+`Python 3.15` · `FastAPI` · `React` · `TypeScript` · `PostgreSQL with pgvector` · `SSE` · `Docker Compose`
 - **Agentic Spec-Driven Workflow:** Decomposes technical specifications into structured engineering tasks and audits code diffs against acceptance criteria using LLM Tool Calling and strict Pydantic v2 structured outputs.
 - **Real-Time Streaming & Semantic Retrieval:** Streams agent reasoning steps and tool calls via Server-Sent Events (SSE) to a React + TypeScript workspace, backed by PostgreSQL `pgvector` (HNSW index) retrieval and multi-container Docker Compose orchestration.
 
