@@ -2,7 +2,7 @@
 
 # Mykhailo Kishko
 
-**Backend & AI Software Engineer · Go, Python (FastAPI) & Distributed Systems**
+**Backend & AI Software Engineer · Go, Python & Distributed Systems**
 
 Lviv, Ukraine · Software Engineering @ Lviv Polytechnic National University
 
