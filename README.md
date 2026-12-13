@@ -26,12 +26,12 @@ I build reliable backend services and AI-assisted developer tools from first pri
 ### Featured Repositories
 
 #### 🤖 [SpecForge AI — Spec-Driven Code & Task Audit Agent](https://github.com/mykhailokishko/specforge-ai)
-`Python 3.12+` · `FastAPI` · `React` · `TypeScript` · `PostgreSQL (pgvector)` · `SSE` · `Docker Compose`
+`Python 3.15` · `FastAPI` · `React` · `TypeScript` · `PostgreSQL (pgvector)` · `SSE` · `Docker Compose`
 - **Agentic Spec-Driven Workflow:** Decomposes technical specifications into structured engineering tasks and audits code diffs against acceptance criteria using LLM Tool Calling and strict Pydantic v2 structured outputs.
 - **Real-Time Streaming & Semantic Retrieval:** Streams agent reasoning steps and tool calls via Server-Sent Events (SSE) to a React + TypeScript workspace, backed by PostgreSQL `pgvector` (HNSW index) retrieval and multi-container Docker Compose orchestration.
 
 #### 💳 [Card Validator API — Fintech Payment Gateway Microservice](https://github.com/mykhailokishko/api-service)
-`Go 1.22+` · `REST API` · `Clean Architecture` · `Docker`
+`Go 1.26` · `REST API` · `Clean Architecture` · `Docker`
 - **Zero-Allocation Luhn (Mod 10):** Implemented a right-to-left $O(N)$ byte traversal running in **`~40 ns/op`** with **`0 B/op`** and **`0 allocs/op`**, eliminating Garbage Collector pressure on hot paths.
 - **Flexible DTOs & Deterministic Testing:** Built a custom `UnmarshalJSON` parser supporting mixed `string` / `number` payloads without precision loss for 16–19 digit PANs, an abstracted `Clock` interface for deterministic expiration validation (`>90%` test coverage with `-race`), and a non-root (`UID 10001`) multi-stage Docker build with graceful shutdown.
 
