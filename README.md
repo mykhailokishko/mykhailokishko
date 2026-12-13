@@ -43,30 +43,29 @@ I build reliable backend services and AI-assisted developer tools from first pri
 - **Team & Tech Leadership:** Led architecture and delivery as Team/Tech Lead at **BEST::HACKath0n-2026** (solving duplicate route creation via idempotency keys) and coordinated a 7-person product team across requirements, UML modeling, Jira/Confluence, and QA traceability (`73% → 92%` coverage).
 
 ---
-
 ### Tech Stack
 
 **Languages & Backend**  
-![Go](https://img.shields.io/badge/Go_1.26-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python_3.15_(FastAPI)-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript_5-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![C/C++](https://img.shields.io/badge/C%2FC++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
+[![Python (FastAPI)](https://img.shields.io/badge/Python_(FastAPI)-3776AB?style=flat-square&logo=python&logoColor=white)](https://fastapi.tiangolo.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/docs/current/sql.html)
+[![C/C++](https://img.shields.io/badge/C%2FC++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 
 **Databases, Messaging & APIs**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16_(pgvector)-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis_7-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka_(KRaft)-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC_%2F_Protobuf_(proto3)-244C5A?style=flat-square&logo=google&logoColor=white)
-![REST & SSE](https://img.shields.io/badge/REST_%2F_SSE-02569B?style=flat-square&logo=fastapi&logoColor=white)
+[![PostgreSQL (pgvector)](https://img.shields.io/badge/PostgreSQL_(pgvector)-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)](https://redis.io/)
+[![Apache Kafka](https://img.shields.io/badge/Apache_Kafka_(KRaft)-231F20?style=flat-square&logo=apachekafka&logoColor=white)](https://kafka.apache.org/)
+[![gRPC / Protobuf](https://img.shields.io/badge/gRPC_%2F_Protobuf-244C5A?style=flat-square&logo=google&logoColor=white)](https://grpc.io/)
+[![REST & SSE](https://img.shields.io/badge/REST_%2F_SSE-02569B?style=flat-square&logo=fastapi&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTTP)
 
 **DevOps, Testing & Workflow**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_(Fedora)-FCC624?style=flat-square&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira_%2F_Confluence-0052CC?style=flat-square&logo=jira&logoColor=white)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Linux (Fedora)](https://img.shields.io/badge/Linux_(Fedora)-FCC624?style=flat-square&logo=linux&logoColor=black)](https://fedoraproject.org/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://docs.gitlab.com/ci/)
+[![Jira / Confluence](https://img.shields.io/badge/Jira_%2F_Confluence-0052CC?style=flat-square&logo=jira&logoColor=white)](https://www.atlassian.com/software/jira)
 
 ---
 
