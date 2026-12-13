@@ -8,7 +8,7 @@ Lviv, Ukraine · Software Engineering @ Lviv Polytechnic National University
 
 [![Telegram](https://img.shields.io/badge/Telegram-@m__kishko-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/m_kishko)
 [![Email](https://img.shields.io/badge/Email-kishkomyhajlo@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kishkomyhajlo@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-mykhailokishko-181710?style=flat-square&logo=github&logoColor=white)](https://github.com/mykhailokishko)
+[![GitHub](https://img.shields.io/badge/GitHub-mykhailokishko-FFFFFF?style=flat-square&logo=github&logoColor=black&labelColor=FFFFFF)](https://github.com/mykhailokishko)
 [![GitLab](https://img.shields.io/badge/GitLab-mykhailokishko-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/mykhailokishko)
 
 </div>
